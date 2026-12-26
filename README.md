@@ -9,13 +9,11 @@
 </p>
 
 <p align="center">
-  ![Python](https://img.shields.io/badge/Python-Programming-blue?logo=python)
-  ![NumPy](https://img.shields.io/badge/NumPy-Foundations-013243?logo=numpy)
-  ![Problems](https://img.shields.io/badge/Problems-50-orange)
-  ![Sections](https://img.shields.io/badge/Sections-7-purple)
+  <img src="https://img.shields.io/badge/Python-Programming-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-Foundations-013243?logo=numpy" />
+  <img src="https://img.shields.io/badge/Problems-50-orange" />
+  <img src="https://img.shields.io/badge/Sections-7-purple" />
 </p>
-
----
 
 ## 📌 About the Project
 
